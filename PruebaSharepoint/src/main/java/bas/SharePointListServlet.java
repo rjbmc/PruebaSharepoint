@@ -34,7 +34,7 @@ public class SharePointListServlet extends HttpServlet {
 
             resp.setContentType("application/json");
             resp.setCharacterEncoding("UTF-8");
-            mapper.writeValue(resp.getWriter(), result);
+            mapper.writeValue(resp.getWriter(), result); 
         } catch (Exception e) {
             resp.setStatus(500);
             resp.getWriter().write("{\"error\":\"" + e.getMessage() + "\"}");
